@@ -4,7 +4,9 @@ Convert the ReadingBank dataset (from LayoutReader: Pre-training of Text and Lay
 
 - Paper: https://arxiv.org/abs/2108.11591
 
-- Dataset: https://mail2sysueducn-my.sharepoint.com/:u:/g/personal/huangyp28_mail2_sysu_edu_cn/Efh3ZWjsA-xFrH2FSjyhSVoBMak6ypmbABWmJEmPwtKhhw?e=tbthMD
+- Original Dataset: https://mail2sysueducn-my.sharepoint.com/:u:/g/personal/huangyp28_mail2_sysu_edu_cn/Efh3ZWjsA-xFrH2FSjyhSVoBMak6ypmbABWmJEmPwtKhhw?e=tbthMD
+
+- Processed Dataset: https://huggingface.co/datasets/albertklorer/readingbank
 
 ### Virtual Environment
 
